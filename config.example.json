@@ -1,0 +1,1 @@
+{"columns":["description","trade","unit","quantity","rate"],"thresholds":{"psi_drift":0.25,"psi_watch":0.1},"types":{"quantity":"numeric"}}
